@@ -2,7 +2,7 @@
   "name": "css-unit-selector",
   "displayName": "CSS Unit Selector",
   "description": "Place multi-cursors or selections on CSS numeric values within selected text",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "nsnet",
   "repository": { "type": "git", "url": "https://github.com/NSNet21/css-unit-selector" },
   "engines": { "vscode": "^1.85.0" },

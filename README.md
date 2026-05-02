@@ -2,7 +2,7 @@
 
 Place multi-cursors or selections on CSS numeric values within your selected text — no more manual clicking through each value.
 
-![CSS Unit Selector demo](assets/how-to-use-css-unit-selector.gif)
+![CSS Unit Selector demo](https://raw.githubusercontent.com/NSNet21/css-unit-selector/main/assets/how-to-use-css-unit-selector.gif)
 
 ## Commands
 
