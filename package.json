@@ -4,24 +4,14 @@
   "description": "Place multi-cursors or selections on CSS numeric values within selected text",
   "version": "0.0.1",
   "publisher": "nsnet",
+  "repository": { "type": "git", "url": "https://github.com/NSNet21/css-unit-selector" },
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Other"],
+  "icon": "assets/icon.png",
   "activationEvents": [],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
-      {
-        "command": "cssUnitSelector.cursorsAfterValues",
-        "title": "CSS Unit Selector: Cursors After Values"
-      },
-      {
-        "command": "cssUnitSelector.cursorsBeforeValues",
-        "title": "CSS Unit Selector: Cursors Before Values"
-      },
-      {
-        "command": "cssUnitSelector.cursorsBetweenNumberAndUnit",
-        "title": "CSS Unit Selector: Cursors Between Number and Unit"
-      },
       {
         "command": "cssUnitSelector.selectValues",
         "title": "CSS Unit Selector: Select Values"
@@ -35,8 +25,8 @@
         "title": "CSS Unit Selector: Filter by Unit Type"
       },
       {
-        "command": "cssUnitSelector.distributeWordList",
-        "title": "CSS Unit Selector: Distribute Word List"
+        "command": "cssUnitSelector.pasteWordList",
+        "title": "CSS Unit Selector: Paste Word List"
       }
     ]
   },

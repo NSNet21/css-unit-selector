@@ -1,17 +1,12 @@
 import * as vscode from 'vscode';
 
-export async function distributeWordList(): Promise<void> {
+export async function pasteWordList(): Promise<void> {
   const editor = vscode.window.activeTextEditor;
   if (!editor) { return; }
 
-  if (editor.selections.length < 2) {
-    vscode.window.showErrorMessage('Please create multiple cursors first');
-    return;
-  }
-
   const input = await vscode.window.showInputBox({
     placeHolder: '3px 4px 5px',
-    prompt: 'Words distributed to each cursor in order — excess words ignored, excess cursors removed',
+    prompt: 'Words pasted to each cursor in order — excess words ignored, excess cursors removed',
   });
   if (input === undefined) { return; }
 
